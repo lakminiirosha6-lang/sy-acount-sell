@@ -1,0 +1,6 @@
+{
+  "name": "SY Account Sell",
+  "description": "The premier Free Fire gaming account marketplace. Buy and sell Free Fire levelups, gun skins, and rare badges securely with Sinhala and English support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
