@@ -1,0 +1,884 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SY ACCOUNT SELL | Sri Lanka Free Fire Account Marketplace</title>
+  <meta name="description" content="Trusted Sri Lanka Free Fire gaming account marketplace. Buy and sell verified levelups, Evo gun skins, and rare bundles safely." />
+  <style>
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html, body {
+      background-color: #0f0f0f;
+      color: #ffffff;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.5;
+      min-height: 100vh;
+      overflow-x: hidden;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button, input, select {
+      font-family: inherit;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+      background-color: #161616;
+    }
+
+    .navbar {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background-color: rgba(15, 15, 15, 0.94);
+      border-bottom: 1px solid #232323;
+      backdrop-filter: blur(8px);
+      padding: 14px 16px;
+    }
+
+    .nav-inner {
+      max-width: 1180px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .brand-logo {
+      width: 40px;
+      height: 40px;
+      border-radius: 10px;
+      background-color: #00ff88;
+      color: #0f0f0f;
+      font-weight: 900;
+      font-size: 18px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .brand-title {
+      font-size: 18px;
+      font-weight: 900;
+      letter-spacing: 0.5px;
+      color: #ffffff;
+    }
+
+    .brand-sub {
+      font-size: 11px;
+      color: #9ca3af;
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      border: 1px solid #2a2a2a;
+      background-color: #181818;
+      color: #ffffff;
+      padding: 8px 14px;
+      border-radius: 10px;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: background-color 0.2s, border-color 0.2s, transform 0.15s;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+    }
+
+    .btn:hover {
+      background-color: #242424;
+      border-color: #3a3a3a;
+    }
+
+    .btn-neon {
+      background-color: #00ff88;
+      border-color: #00ff88;
+      color: #0f0f0f;
+      font-weight: 900;
+    }
+
+    .btn-neon:hover {
+      background-color: #00e077;
+      border-color: #00e077;
+    }
+
+    .container {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 24px 16px 60px;
+    }
+
+    .hero {
+      background: linear-gradient(135deg, #141414 0%, #0f1f17 100%);
+      border: 1px solid #22352b;
+      border-radius: 20px;
+      padding: 28px 22px;
+      margin-bottom: 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .hero-tag {
+      display: inline-block;
+      width: fit-content;
+      background-color: rgba(0, 255, 136, 0.12);
+      border: 1px solid rgba(0, 255, 136, 0.35);
+      color: #00ff88;
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      padding: 4px 10px;
+      border-radius: 999px;
+    }
+
+    .hero h1 {
+      font-size: clamp(24px, 4vw, 38px);
+      font-weight: 900;
+      line-height: 1.15;
+      color: #ffffff;
+    }
+
+    .hero h1 span {
+      color: #00ff88;
+    }
+
+    .hero p {
+      color: #b5b5be;
+      font-size: 14px;
+      max-width: 680px;
+    }
+
+    .hero-stats {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+      gap: 10px;
+      margin-top: 4px;
+    }
+
+    .stat-box {
+      background-color: #161616;
+      border: 1px solid #262626;
+      border-radius: 12px;
+      padding: 12px;
+    }
+
+    .stat-value {
+      color: #00ff88;
+      font-size: 18px;
+      font-weight: 900;
+    }
+
+    .stat-label {
+      color: #9ca3af;
+      font-size: 11px;
+      margin-top: 2px;
+    }
+
+    .filters-bar {
+      background-color: #151515;
+      border: 1px solid #252525;
+      border-radius: 16px;
+      padding: 14px;
+      margin-bottom: 24px;
+      display: grid;
+      grid-template-columns: 1.6fr 1fr 1fr auto;
+      gap: 10px;
+      align-items: center;
+    }
+
+    .input-field {
+      width: 100%;
+      background-color: #0f0f0f;
+      border: 1px solid #2d2d2d;
+      color: #ffffff;
+      border-radius: 10px;
+      padding: 10px 12px;
+      font-size: 13px;
+      outline: none;
+    }
+
+    .input-field:focus {
+      border-color: #00ff88;
+    }
+
+    .section-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 16px;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .section-title {
+      font-size: 16px;
+      font-weight: 900;
+      letter-spacing: 0.8px;
+      text-transform: uppercase;
+      color: #ffffff;
+    }
+
+    .count-pill {
+      background-color: #181818;
+      border: 1px solid #2c2c2c;
+      color: #00ff88;
+      font-size: 12px;
+      font-weight: 800;
+      padding: 3px 10px;
+      border-radius: 999px;
+    }
+
+    .cards-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+      gap: 18px;
+    }
+
+    .card {
+      background-color: #151515;
+      border: 1px solid #252525;
+      border-radius: 18px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.2s, border-color 0.2s;
+    }
+
+    .card:hover {
+      transform: translateY(-2px);
+      border-color: rgba(0, 255, 136, 0.45);
+    }
+
+    .card-img-wrap {
+      position: relative;
+      height: 185px;
+      background-color: #1b1b1b;
+      overflow: hidden;
+    }
+
+    .card-img-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      background-color: #1b1b1b;
+    }
+
+    .badge-rank {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      background-color: rgba(15, 15, 15, 0.88);
+      border: 1px solid #00ff88;
+      color: #00ff88;
+      font-size: 10px;
+      font-weight: 800;
+      text-transform: uppercase;
+      padding: 4px 8px;
+      border-radius: 8px;
+    }
+
+    .badge-verified {
+      position: absolute;
+      top: 10px;
+      right: 10px;
+      background-color: #00ff88;
+      color: #0f0f0f;
+      font-size: 10px;
+      font-weight: 900;
+      padding: 4px 8px;
+      border-radius: 8px;
+    }
+
+    .card-body {
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      flex: 1;
+    }
+
+    .card-id {
+      font-size: 11px;
+      color: #9ca3af;
+      font-family: monospace;
+    }
+
+    .card-title {
+      font-size: 15px;
+      font-weight: 800;
+      color: #ffffff;
+      line-height: 1.3;
+    }
+
+    .card-meta {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      font-size: 11px;
+      color: #d1d5db;
+    }
+
+    .meta-chip {
+      background-color: #1f1f1f;
+      border: 1px solid #2c2c2c;
+      padding: 3px 8px;
+      border-radius: 6px;
+    }
+
+    .card-tags {
+      font-size: 12px;
+      color: #9ca3af;
+      line-height: 1.45;
+    }
+
+    .card-footer {
+      margin-top: auto;
+      padding-top: 12px;
+      border-top: 1px solid #242424;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .price {
+      font-size: 18px;
+      font-weight: 900;
+      color: #00ff88;
+      font-family: monospace;
+    }
+
+    .card-btns {
+      display: flex;
+      gap: 6px;
+    }
+
+    .empty-box {
+      background-color: #151515;
+      border: 1px solid #262626;
+      border-radius: 16px;
+      padding: 36px 20px;
+      text-align: center;
+      color: #9ca3af;
+    }
+
+    .modal-overlay {
+      position: fixed;
+      inset: 0;
+      z-index: 60;
+      background-color: rgba(0, 0, 0, 0.85);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+    }
+
+    .modal-overlay.open {
+      display: flex;
+    }
+
+    .modal-card {
+      background-color: #141414;
+      border: 1px solid #2c2c2c;
+      border-radius: 20px;
+      width: 100%;
+      max-width: 520px;
+      max-height: 90vh;
+      overflow-y: auto;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .modal-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-bottom: 1px solid #252525;
+      padding-bottom: 10px;
+    }
+
+    .modal-header h3 {
+      font-size: 16px;
+      font-weight: 900;
+      color: #00ff88;
+    }
+
+    .close-btn {
+      background-color: #222222;
+      color: #ffffff;
+      border: none;
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+      font-weight: 900;
+      cursor: pointer;
+    }
+
+    .pay-box {
+      background-color: #0f0f0f;
+      border: 1px solid #292929;
+      border-radius: 12px;
+      padding: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .toast {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      z-index: 80;
+      background-color: #161616;
+      border: 1px solid #00ff88;
+      color: #00ff88;
+      padding: 10px 16px;
+      border-radius: 12px;
+      font-size: 12px;
+      font-weight: 800;
+      display: none;
+    }
+
+    .toast.show {
+      display: block;
+    }
+
+    footer {
+      border-top: 1px solid #202020;
+      background-color: #0b0b0b;
+      padding: 22px 16px;
+      text-align: center;
+      color: #71717a;
+      font-size: 12px;
+    }
+
+    @media (max-width: 768px) {
+      .filters-bar {
+        grid-template-columns: 1fr;
+      }
+      .hero {
+        padding: 20px 16px;
+      }
+      .card-footer {
+        flex-direction: column;
+        align-items: stretch;
+      }
+      .card-btns {
+        width: 100%;
+      }
+      .card-btns .btn {
+        flex: 1;
+      }
+    }
+  </style>
+</head>
+<body style="background-color: #0f0f0f; color: #ffffff;">
+
+  <nav class="navbar">
+    <div class="nav-inner">
+      <div class="brand">
+        <div class="brand-logo">SY</div>
+        <div>
+          <div class="brand-title">SY ACCOUNT SELL</div>
+          <div class="brand-sub" id="navSubtitle">Trusted Free Fire Account Hub • Sri Lanka</div>
+        </div>
+      </div>
+
+      <div class="nav-actions">
+        <button type="button" class="btn" id="langBtn" onclick="toggleLanguage()">සිංහල</button>
+        <a
+          class="btn btn-neon"
+          href="https://wa.me/94768303937?text=Hi%20Admin%2C%20I%20want%20to%20buy%20or%20sell%20a%20Free%20Fire%20account%20on%20SY%20ACCOUNT%20SELL."
+          target="_blank"
+          rel="noopener noreferrer"
+          id="sellWhatsappBtn"
+        >
+          💬 WhatsApp Admin
+        </a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container">
+    <section class="hero">
+      <span class="hero-tag" id="heroTag">SL NO.1 GAMING ACCOUNT ESCROW</span>
+      <h1 id="heroHeading">GET THE ULTIMATE <span>FREE FIRE</span> ACCOUNTS</h1>
+      <p id="heroDesc">
+        Browse verified Free Fire accounts with maxed Evo Gun Skins, Red &amp; Green Criminal bundles, Angelic Pants, and Grandmaster badges. 100% scam-free Sri Lanka Admin middleman service.
+      </p>
+
+      <div class="hero-stats">
+        <div class="stat-box">
+          <div class="stat-value">100%</div>
+          <div class="stat-label" id="stat1">Verified Admin Escrow</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-value">5 MIN</div>
+          <div class="stat-label" id="stat2">Fast Credential Delivery</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-value">eZ Cash</div>
+          <div class="stat-label" id="stat3">eZ Cash &amp; Bank Transfer</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="filters-bar">
+      <input
+        type="text"
+        id="searchInput"
+        class="input-field"
+        placeholder="Search by ID, Gun Skin, Bundle, Title..."
+        oninput="renderAccounts()"
+      />
+      <select id="rankFilter" class="input-field" onchange="renderAccounts()">
+        <option value="All">All Ranks</option>
+        <option value="Grandmaster">Grandmaster</option>
+        <option value="Heroic">Heroic</option>
+        <option value="Diamond">Diamond</option>
+      </select>
+      <select id="priceFilter" class="input-field" onchange="renderAccounts()">
+        <option value="999999">Any Price</option>
+        <option value="15000">Under Rs. 15,000</option>
+        <option value="30000">Under Rs. 30,000</option>
+        <option value="50000">Under Rs. 50,000</option>
+      </select>
+      <button type="button" class="btn" onclick="resetFilters()" id="resetBtn">Reset</button>
+    </section>
+
+    <div class="section-head">
+      <h2 class="section-title" id="listHeading">AVAILABLE FREE FIRE ACCOUNTS</h2>
+      <span class="count-pill" id="accountCount">0 Accounts</span>
+    </div>
+
+    <section class="cards-grid" id="accountsGrid"></section>
+  </main>
+
+  <div class="modal-overlay" id="detailModal" onclick="closeModalOnBackdrop(event, 'detailModal')">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3 id="detailTitle">Account Details</h3>
+        <button type="button" class="close-btn" onclick="closeModal('detailModal')">✕</button>
+      </div>
+      <div id="detailContent"></div>
+    </div>
+  </div>
+
+  <div class="modal-overlay" id="buyModal" onclick="closeModalOnBackdrop(event, 'buyModal')">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3 id="buyTitle">Buy Account via Admin Escrow</h3>
+        <button type="button" class="close-btn" onclick="closeModal('buyModal')">✕</button>
+      </div>
+      <div id="buySummary" style="font-size: 13px; color: #d4d4d8;"></div>
+      <div class="pay-box">
+        <div>
+          <div style="font-size: 10px; color: #9ca3af; text-transform: uppercase;">eZ Cash Number</div>
+          <div style="font-size: 16px; font-weight: 900; font-family: monospace; color: #00ff88;">0768303937</div>
+        </div>
+        <button type="button" class="btn btn-neon" onclick="copyEzCash()">Copy</button>
+      </div>
+      <input type="text" id="buyerNameInput" class="input-field" placeholder="Your Name" />
+      <input type="text" id="buyerWaInput" class="input-field" placeholder="Your WhatsApp Number (e.g. 0761234567)" />
+      <input type="text" id="buyerRefInput" class="input-field" placeholder="eZ Cash Ref Code (optional)" />
+      <button type="button" class="btn btn-neon" style="width: 100%; padding: 12px;" onclick="sendOrderOnWhatsApp()">
+        🚀 Confirm &amp; Send Order via WhatsApp
+      </button>
+    </div>
+  </div>
+
+  <div class="toast" id="toastBox"></div>
+
+  <footer>
+    © 2026 SY ACCOUNT SELL • Sri Lanka Free Fire Account Marketplace
+  </footer>
+
+  <script>
+    (function () {
+      var FALLBACK_SVG =
+        'data:image/svg+xml;charset=UTF-8,' +
+        encodeURIComponent(
+          '<svg xmlns="http://www.w3.org/2000/svg" width="600" height="360" viewBox="0 0 600 360">' +
+            '<rect width="600" height="360" fill="#161616"/>' +
+            '<text x="50%" y="48%" dominant-baseline="middle" text-anchor="middle" fill="#00ff88" font-family="Arial,sans-serif" font-size="24" font-weight="bold">SY ACCOUNT SELL</text>' +
+            '<text x="50%" y="60%" dominant-baseline="middle" text-anchor="middle" fill="#9ca3af" font-family="Arial,sans-serif" font-size="14">Free Fire Verified Account</text>' +
+          '</svg>'
+        );
+
+      var ACCOUNTS = [
+        {
+          id: "FF-7391D",
+          title: "GRANDMASTER MAX DRACO ACCOUNT | SEASON 2 ELITE PASS",
+          level: 76,
+          likes: 28430,
+          price: 48000,
+          region: "Colombo",
+          rank: "Grandmaster",
+          verified: true,
+          evoGuns: ["AK-47 Blue Flame Draco (Lvl 7)", "MP40 Cobra (Lvl 7)", "Scar Megalodon Alpha (Lvl 5)"],
+          rareBundles: ["Red Criminal Bundle", "Season 2 Elite Pass", "Angelic Pants", "Cobra Bundle"],
+          descriptionEn: "Ultimate maxed-out competitive account with Grandmaster badge, Level 7 Draco AK and MP40 Cobra.",
+          descriptionSi: "Grandmaster බැජ් එක, ලෙවල් 7 Draco AK සහ MP40 Cobra ඇතුළත් සුපිරිම ගිණුමකි.",
+          image: "https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&q=80&w=600"
+        },
+        {
+          id: "FF-1052X",
+          title: "HEROIC EVO COLLECTOR SPECIAL | ACTIVE ID SINCE 2021",
+          level: 68,
+          likes: 12500,
+          price: 22500,
+          region: "Gampaha",
+          rank: "Heroic",
+          verified: true,
+          evoGuns: ["MP40 Cobra (Lvl 5)", "Scar Megalodon Alpha (Lvl 4)"],
+          rareBundles: ["Cobra Bundle", "Street Boy Bundle", "Angelic Pants"],
+          descriptionEn: "Clean personal Level 68 account with classic elite items and Evo weapons.",
+          descriptionSi: "ඉතා පිරිසිදු මට්ටම 68 ගිණුමකි. MP40 Cobra සහ Scar Megalodon ඇත.",
+          image: "https://images.unsplash.com/photo-1560253023-3ec5d502959f?auto=format&fit=crop&q=80&w=600"
+        },
+        {
+          id: "FF-88439",
+          title: "BUDGET GREEN CRIMINAL TIER ACCOUNT",
+          level: 59,
+          likes: 4200,
+          price: 9500,
+          region: "Kandy",
+          rank: "Diamond",
+          verified: false,
+          evoGuns: ["AK-47 Blue Flame Draco (Lvl 2)"],
+          rareBundles: ["Green Criminal Bundle", "Bunny Bundle"],
+          descriptionEn: "Budget showcase account featuring rare Green Criminal bundle and Draco AK.",
+          descriptionSi: "අඩු මිලකට Green Criminal බණ්ඩලය සහ Draco AK සමග ලබාගත හැක.",
+          image: "https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&q=80&w=600"
+        }
+      ];
+
+      var currentLang = "EN";
+      var selectedBuyAccount = null;
+
+      function escapeHtml(str) {
+        return String(str)
+          .replace(/&/g, "&amp;")
+          .replace(/</g, "&lt;")
+          .replace(/>/g, "&gt;")
+          .replace(/"/g, "&quot;")
+          .replace(/'/g, "&#039;");
+      }
+
+      function showToast(msg) {
+        var el = document.getElementById("toastBox");
+        if (!el) return;
+        el.textContent = msg;
+        el.classList.add("show");
+        setTimeout(function () {
+          el.classList.remove("show");
+        }, 2800);
+      }
+
+      window.toggleLanguage = function () {
+        currentLang = currentLang === "EN" ? "SI" : "EN";
+        var isSi = currentLang === "SI";
+        document.getElementById("langBtn").textContent = isSi ? "English" : "සිංහල";
+        document.getElementById("navSubtitle").textContent = isSi
+          ? "විශ්වාසවන්ත Free Fire ගිණුම් වෙළඳපොල"
+          : "Trusted Free Fire Account Hub • Sri Lanka";
+        document.getElementById("heroHeading").innerHTML = isSi
+          ? 'සුපිරිම <span>FREE FIRE</span> ගිණුම් මෙතනින් ගන්න'
+          : 'GET THE ULTIMATE <span>FREE FIRE</span> ACCOUNTS';
+        document.getElementById("heroDesc").textContent = isSi
+          ? "Evo Gun Skins, Red/Green Criminal bundles සහ Grandmaster badges සහිත Free Fire ගිණුම් 100%ක් ආරක්ෂිතව මිලදී ගන්න."
+          : "Browse verified Free Fire accounts with maxed Evo Gun Skins, Red & Green Criminal bundles, Angelic Pants, and Grandmaster badges. 100% scam-free Sri Lanka Admin middleman service.";
+        document.getElementById("listHeading").textContent = isSi
+          ? "දැනට විකිණීමට ඇති ගිණුම්"
+          : "AVAILABLE FREE FIRE ACCOUNTS";
+        document.getElementById("resetBtn").textContent = isSi ? "මුලට" : "Reset";
+        renderAccounts();
+      };
+
+      window.resetFilters = function () {
+        document.getElementById("searchInput").value = "";
+        document.getElementById("rankFilter").value = "All";
+        document.getElementById("priceFilter").value = "999999";
+        renderAccounts();
+      };
+
+      window.renderAccounts = function () {
+        var grid = document.getElementById("accountsGrid");
+        var countEl = document.getElementById("accountCount");
+        if (!grid) return;
+
+        var query = (document.getElementById("searchInput").value || "").toLowerCase().trim();
+        var rank = document.getElementById("rankFilter").value;
+        var maxPrice = Number(document.getElementById("priceFilter").value) || 999999;
+
+        var filtered = ACCOUNTS.filter(function (acc) {
+          if (rank !== "All" && acc.rank !== rank) return false;
+          if (acc.price > maxPrice) return false;
+          if (query) {
+            var blob = (
+              acc.id + " " + acc.title + " " + acc.rank + " " +
+              acc.evoGuns.join(" ") + " " + acc.rareBundles.join(" ")
+            ).toLowerCase();
+            if (blob.indexOf(query) === -1) return false;
+          }
+          return true;
+        });
+
+        countEl.textContent = filtered.length + (currentLang === "SI" ? " ගිණුම්" : " Accounts");
+
+        if (filtered.length === 0) {
+          grid.innerHTML =
+            '<div class="empty-box" style="grid-column: 1 / -1;">' +
+              '<p style="font-size:15px;font-weight:700;color:#ffffff;margin-bottom:8px;">' +
+                (currentLang === "SI" ? "ගැලපෙන ගිණුම් හමු නොවීය" : "No Matching Accounts Found") +
+              '</p>' +
+              '<button type="button" class="btn btn-neon" onclick="resetFilters()">Reset Filters</button>' +
+            '</div>';
+          return;
+        }
+
+        grid.innerHTML = filtered.map(function (acc) {
+          var verifiedHtml = acc.verified ? '<span class="badge-verified">VERIFIED ✓</span>' : '';
+          return (
+            '<article class="card">' +
+              '<div class="card-img-wrap">' +
+                '<img src="' + escapeHtml(acc.image) + '" alt="' + escapeHtml(acc.title) + '" loading="lazy" onerror="this.onerror=null;this.src=\'' + FALLBACK_SVG + '\';" />' +
+                '<span class="badge-rank">' + escapeHtml(acc.rank) + '</span>' +
+                verifiedHtml +
+              '</div>' +
+              '<div class="card-body">' +
+                '<div class="card-id">' + escapeHtml(acc.id) + ' • ' + escapeHtml(acc.region) + '</div>' +
+                '<h3 class="card-title">' + escapeHtml(acc.title) + '</h3>' +
+                '<div class="card-meta">' +
+                  '<span class="meta-chip">LVL ' + acc.level + '</span>' +
+                  '<span class="meta-chip">♥ ' + acc.likes.toLocaleString() + '</span>' +
+                '</div>' +
+                '<div class="card-tags">' +
+                  '🔫 ' + escapeHtml(acc.evoGuns.join(", ")) +
+                '</div>' +
+                '<div class="card-footer">' +
+                  '<span class="price">Rs. ' + acc.price.toLocaleString() + '</span>' +
+                  '<div class="card-btns">' +
+                    '<button type="button" class="btn" onclick="openDetailModal(\'' + escapeHtml(acc.id) + '\')">Details</button>' +
+                    '<button type="button" class="btn btn-neon" onclick="openBuyModal(\'' + escapeHtml(acc.id) + '\')">Buy</button>' +
+                  '</div>' +
+                '</div>' +
+              '</div>' +
+            '</article>'
+          );
+        }).join("");
+      };
+
+      window.openDetailModal = function (id) {
+        var acc = ACCOUNTS.find(function (a) { return a.id === id; });
+        if (!acc) return;
+        document.getElementById("detailTitle").textContent = acc.id + " — " + acc.rank;
+        var desc = currentLang === "SI" ? acc.descriptionSi : acc.descriptionEn;
+        document.getElementById("detailContent").innerHTML =
+          '<img src="' + escapeHtml(acc.image) + '" alt="' + escapeHtml(acc.title) + '" style="width:100%;height:190px;object-fit:cover;border-radius:12px;background-color:#1b1b1b;margin-bottom:12px;" onerror="this.onerror=null;this.src=\'' + FALLBACK_SVG + '\';" />' +
+          '<h4 style="font-size:15px;font-weight:800;margin-bottom:8px;">' + escapeHtml(acc.title) + '</h4>' +
+          '<p style="font-size:13px;color:#d4d4d8;margin-bottom:10px;">' + escapeHtml(desc) + '</p>' +
+          '<p style="font-size:12px;color:#9ca3af;margin-bottom:6px;"><strong style="color:#00ff88;">Evo Guns:</strong> ' + escapeHtml(acc.evoGuns.join(", ")) + '</p>' +
+          '<p style="font-size:12px;color:#9ca3af;margin-bottom:14px;"><strong style="color:#00ff88;">Bundles:</strong> ' + escapeHtml(acc.rareBundles.join(", ")) + '</p>' +
+          '<button type="button" class="btn btn-neon" style="width:100%;padding:12px;" onclick="closeModal(\'detailModal\');openBuyModal(\'' + escapeHtml(acc.id) + '\');">Buy Now • Rs. ' + acc.price.toLocaleString() + '</button>';
+        document.getElementById("detailModal").classList.add("open");
+      };
+
+      window.openBuyModal = function (id) {
+        var acc = ACCOUNTS.find(function (a) { return a.id === id; });
+        if (!acc) return;
+        selectedBuyAccount = acc;
+        document.getElementById("buyTitle").textContent = "Buy " + acc.id;
+        document.getElementById("buySummary").innerHTML =
+          '<div style="background:#0f0f0f;border:1px solid #262626;border-radius:12px;padding:12px;">' +
+            '<div style="font-weight:800;color:#ffffff;">' + escapeHtml(acc.title) + '</div>' +
+            '<div style="color:#00ff88;font-weight:900;font-size:16px;margin-top:4px;font-family:monospace;">Rs. ' + acc.price.toLocaleString() + ' LKR</div>' +
+          '</div>';
+        document.getElementById("buyModal").classList.add("open");
+      };
+
+      window.closeModal = function (id) {
+        var el = document.getElementById(id);
+        if (el) el.classList.remove("open");
+      };
+
+      window.closeModalOnBackdrop = function (event, id) {
+        if (event.target && event.target.id === id) {
+          closeModal(id);
+        }
+      };
+
+      window.copyEzCash = function () {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText("0768303937").then(function () {
+            showToast("eZ Cash number copied: 0768303937");
+          }).catch(function () {
+            showToast("eZ Cash: 0768303937");
+          });
+        } else {
+          showToast("eZ Cash: 0768303937");
+        }
+      };
+
+      window.sendOrderOnWhatsApp = function () {
+        if (!selectedBuyAccount) return;
+        var name = (document.getElementById("buyerNameInput").value || "").trim();
+        var wa = (document.getElementById("buyerWaInput").value || "").trim();
+        var ref = (document.getElementById("buyerRefInput").value || "").trim();
+        if (!name || !wa) {
+          showToast("Please enter your Name and WhatsApp number");
+          return;
+        }
+        var msg =
+          "Hi SY Account Sell Admin!%0A" +
+          "Account ID: " + encodeURIComponent(selectedBuyAccount.id) + "%0A" +
+          "Price: Rs. " + encodeURIComponent(selectedBuyAccount.price.toLocaleString()) + "%0A" +
+          "Name: " + encodeURIComponent(name) + "%0A" +
+          "WhatsApp: " + encodeURIComponent(wa) +
+          (ref ? "%0AeZ Cash Ref: " + encodeURIComponent(ref) : "");
+        var link = document.createElement("a");
+        link.href = "https://wa.me/94768303937?text=" + msg;
+        link.target = "_blank";
+        link.rel = "noopener noreferrer";
+        document.body.appendChild(link);
+        link.click();
+        document.body.removeChild(link);
+        closeModal("buyModal");
+      };
+
+      renderAccounts();
+    })();
+  </script>
+</body>
+</html>
